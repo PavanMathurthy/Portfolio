@@ -1,0 +1,105 @@
+.about {
+    padding: 100px 10%;
+    background-color: var(--bg-dark);
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.imageWrapper {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.profileImage {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.profilePlaceholder {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 160px;
+    color: #999;
+}
+
+.title {
+    font-size: 2rem;
+    margin-bottom: 3rem;
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.title::after {
+    content: "";
+    display: block;
+    height: 1px;
+    width: 300px;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.title span {
+    color: var(--accent-primary);
+    font-weight: 700;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 4rem;
+    align-items: start;
+}
+
+.text p {
+    margin-bottom: 1.5rem;
+    color: var(--text-secondary);
+    font-size: 1.1rem;
+}
+
+.highlights {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.highlights li {
+    position: relative;
+    padding-left: 1.5rem;
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+}
+
+.highlights li::before {
+    content: "▹";
+    position: absolute;
+    left: 0;
+    color: var(--accent-primary);
+}
+
+/* Image styles merged with previous definitions */
+
+@media (max-width: 768px) {
+    .about {
+        padding: 80px 5%;
+    }
+
+    .content {
+        grid-template-columns: 1fr;
+    }
+
+    .title::after {
+        width: 100%;
+    }
+}
